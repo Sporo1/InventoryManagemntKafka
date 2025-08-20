@@ -1,0 +1,230 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{378922C3-46FE-41D2-B48E-BB749849AA0A}|InventoryProducer\\InventoryProducer.csproj|c:\\users\\siposetu.xuma\\source\\repos\\kafka\\inventorymanagement\\inventoryproducer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{378922C3-46FE-41D2-B48E-BB749849AA0A}|InventoryProducer\\InventoryProducer.csproj|solutionrelative:inventoryproducer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{378922C3-46FE-41D2-B48E-BB749849AA0A}|InventoryProducer\\InventoryProducer.csproj|c:\\users\\siposetu.xuma\\source\\repos\\kafka\\inventorymanagement\\inventoryproducer\\inventoryproducer.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{378922C3-46FE-41D2-B48E-BB749849AA0A}|InventoryProducer\\InventoryProducer.csproj|solutionrelative:inventoryproducer\\inventoryproducer.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F165F707-9CD3-4862-AD4C-EC5973AE5276}|InventoryConsumer\\InventoryConsumer.csproj|c:\\users\\siposetu.xuma\\source\\repos\\kafka\\inventorymanagement\\inventoryconsumer\\services\\consumerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F165F707-9CD3-4862-AD4C-EC5973AE5276}|InventoryConsumer\\InventoryConsumer.csproj|solutionrelative:inventoryconsumer\\services\\consumerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F165F707-9CD3-4862-AD4C-EC5973AE5276}|InventoryConsumer\\InventoryConsumer.csproj|c:\\users\\siposetu.xuma\\source\\repos\\kafka\\inventorymanagement\\inventoryconsumer\\controllers\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F165F707-9CD3-4862-AD4C-EC5973AE5276}|InventoryConsumer\\InventoryConsumer.csproj|solutionrelative:inventoryconsumer\\controllers\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F165F707-9CD3-4862-AD4C-EC5973AE5276}|InventoryConsumer\\InventoryConsumer.csproj|c:\\users\\siposetu.xuma\\source\\repos\\kafka\\inventorymanagement\\inventoryconsumer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F165F707-9CD3-4862-AD4C-EC5973AE5276}|InventoryConsumer\\InventoryConsumer.csproj|solutionrelative:inventoryconsumer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{378922C3-46FE-41D2-B48E-BB749849AA0A}|InventoryProducer\\InventoryProducer.csproj|c:\\users\\siposetu.xuma\\source\\repos\\kafka\\inventorymanagement\\inventoryproducer\\controllers\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{378922C3-46FE-41D2-B48E-BB749849AA0A}|InventoryProducer\\InventoryProducer.csproj|solutionrelative:inventoryproducer\\controllers\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{378922C3-46FE-41D2-B48E-BB749849AA0A}|InventoryProducer\\InventoryProducer.csproj|c:\\users\\siposetu.xuma\\source\\repos\\kafka\\inventorymanagement\\inventoryproducer\\services\\producerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{378922C3-46FE-41D2-B48E-BB749849AA0A}|InventoryProducer\\InventoryProducer.csproj|solutionrelative:inventoryproducer\\services\\producerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{378922C3-46FE-41D2-B48E-BB749849AA0A}|InventoryProducer\\InventoryProducer.csproj|c:\\users\\siposetu.xuma\\source\\repos\\kafka\\inventorymanagement\\inventoryproducer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{378922C3-46FE-41D2-B48E-BB749849AA0A}|InventoryProducer\\InventoryProducer.csproj|solutionrelative:inventoryproducer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F165F707-9CD3-4862-AD4C-EC5973AE5276}|InventoryConsumer\\InventoryConsumer.csproj|c:\\users\\siposetu.xuma\\source\\repos\\kafka\\inventorymanagement\\inventoryconsumer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F165F707-9CD3-4862-AD4C-EC5973AE5276}|InventoryConsumer\\InventoryConsumer.csproj|solutionrelative:inventoryconsumer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{378922C3-46FE-41D2-B48E-BB749849AA0A}|InventoryProducer\\InventoryProducer.csproj|c:\\users\\siposetu.xuma\\source\\repos\\kafka\\inventorymanagement\\inventoryproducer\\models\\inventorydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{378922C3-46FE-41D2-B48E-BB749849AA0A}|InventoryProducer\\InventoryProducer.csproj|solutionrelative:inventoryproducer\\models\\inventorydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{378922C3-46FE-41D2-B48E-BB749849AA0A}|InventoryProducer\\InventoryProducer.csproj|c:\\users\\siposetu.xuma\\source\\repos\\kafka\\inventorymanagement\\inventoryproducer\\models\\inventoryupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{378922C3-46FE-41D2-B48E-BB749849AA0A}|InventoryProducer\\InventoryProducer.csproj|solutionrelative:inventoryproducer\\models\\inventoryupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F165F707-9CD3-4862-AD4C-EC5973AE5276}|InventoryConsumer\\InventoryConsumer.csproj|c:\\users\\siposetu.xuma\\source\\repos\\kafka\\inventorymanagement\\inventoryconsumer\\models\\inventoryupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F165F707-9CD3-4862-AD4C-EC5973AE5276}|InventoryConsumer\\InventoryConsumer.csproj|solutionrelative:inventoryconsumer\\models\\inventoryupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F165F707-9CD3-4862-AD4C-EC5973AE5276}|InventoryConsumer\\InventoryConsumer.csproj|c:\\users\\siposetu.xuma\\source\\repos\\kafka\\inventorymanagement\\inventoryconsumer\\models\\inventorydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F165F707-9CD3-4862-AD4C-EC5973AE5276}|InventoryConsumer\\InventoryConsumer.csproj|solutionrelative:inventoryconsumer\\models\\inventorydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InventoryProducer",
+              "DocumentMoniker": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryProducer\\InventoryProducer.csproj",
+              "RelativeDocumentMoniker": "InventoryProducer\\InventoryProducer.csproj",
+              "ToolTip": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryProducer\\InventoryProducer.csproj",
+              "RelativeToolTip": "InventoryProducer\\InventoryProducer.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-15T12:00:24.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InventoryController.cs",
+              "DocumentMoniker": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryConsumer\\Controllers\\InventoryController.cs",
+              "RelativeDocumentMoniker": "InventoryConsumer\\Controllers\\InventoryController.cs",
+              "ToolTip": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryConsumer\\Controllers\\InventoryController.cs",
+              "RelativeToolTip": "InventoryConsumer\\Controllers\\InventoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:04:59.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConsumerService.cs",
+              "DocumentMoniker": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryConsumer\\Services\\ConsumerService.cs",
+              "RelativeDocumentMoniker": "InventoryConsumer\\Services\\ConsumerService.cs",
+              "ToolTip": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryConsumer\\Services\\ConsumerService.cs",
+              "RelativeToolTip": "InventoryConsumer\\Services\\ConsumerService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBkAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:01:50.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryProducer\\appsettings.json",
+              "RelativeDocumentMoniker": "InventoryProducer\\appsettings.json",
+              "ToolTip": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryProducer\\appsettings.json",
+              "RelativeToolTip": "InventoryProducer\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-15T11:01:08.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InventoryUpdateRequest.cs",
+              "DocumentMoniker": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryProducer\\Models\\InventoryUpdateRequest.cs",
+              "RelativeDocumentMoniker": "InventoryProducer\\Models\\InventoryUpdateRequest.cs",
+              "ToolTip": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryProducer\\Models\\InventoryUpdateRequest.cs",
+              "RelativeToolTip": "InventoryProducer\\Models\\InventoryUpdateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T10:57:34.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InventoryDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryProducer\\Models\\InventoryDbContext.cs",
+              "RelativeDocumentMoniker": "InventoryProducer\\Models\\InventoryDbContext.cs",
+              "ToolTip": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryProducer\\Models\\InventoryDbContext.cs",
+              "RelativeToolTip": "InventoryProducer\\Models\\InventoryDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T10:57:21.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryProducer\\Program.cs",
+              "RelativeDocumentMoniker": "InventoryProducer\\Program.cs",
+              "ToolTip": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryProducer\\Program.cs",
+              "RelativeToolTip": "InventoryProducer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T10:55:00.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryConsumer\\Program.cs",
+              "RelativeDocumentMoniker": "InventoryConsumer\\Program.cs",
+              "ToolTip": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryConsumer\\Program.cs",
+              "RelativeToolTip": "InventoryConsumer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:05:48.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InventoryController.cs",
+              "DocumentMoniker": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryProducer\\Controllers\\InventoryController.cs",
+              "RelativeDocumentMoniker": "InventoryProducer\\Controllers\\InventoryController.cs",
+              "ToolTip": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryProducer\\Controllers\\InventoryController.cs",
+              "RelativeToolTip": "InventoryProducer\\Controllers\\InventoryController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAEwBgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T10:53:37.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProducerService.cs",
+              "DocumentMoniker": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryProducer\\Services\\ProducerService.cs",
+              "RelativeDocumentMoniker": "InventoryProducer\\Services\\ProducerService.cs",
+              "ToolTip": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryProducer\\Services\\ProducerService.cs",
+              "RelativeToolTip": "InventoryProducer\\Services\\ProducerService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T10:51:18.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryConsumer\\appsettings.json",
+              "RelativeDocumentMoniker": "InventoryConsumer\\appsettings.json",
+              "ToolTip": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryConsumer\\appsettings.json",
+              "RelativeToolTip": "InventoryConsumer\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-15T10:50:03.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InventoryDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryConsumer\\Models\\InventoryDbContext.cs",
+              "RelativeDocumentMoniker": "InventoryConsumer\\Models\\InventoryDbContext.cs",
+              "ToolTip": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryConsumer\\Models\\InventoryDbContext.cs",
+              "RelativeToolTip": "InventoryConsumer\\Models\\InventoryDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T10:49:32.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InventoryUpdateRequest.cs",
+              "DocumentMoniker": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryConsumer\\Models\\InventoryUpdateRequest.cs",
+              "RelativeDocumentMoniker": "InventoryConsumer\\Models\\InventoryUpdateRequest.cs",
+              "ToolTip": "C:\\Users\\siposetu.xuma\\source\\repos\\Kafka\\InventoryManagement\\InventoryConsumer\\Models\\InventoryUpdateRequest.cs",
+              "RelativeToolTip": "InventoryConsumer\\Models\\InventoryUpdateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T10:48:34.582Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

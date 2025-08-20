@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "cF1w+w7DSaOhG0s70fcJnlU5Bt12lp7MCW9KHCkDbRA=",
+  "Source": "InventoryProducer",
+  "BasePath": "_content/InventoryProducer",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

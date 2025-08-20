@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "t2SRv5aPu46WFlA/GNDiFxHbOEPEK9xPAapq9PdKzls=",
+  "Source": "InventoryConsumer",
+  "BasePath": "_content/InventoryConsumer",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

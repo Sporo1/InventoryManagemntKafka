@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "InventoryProducer\\InventoryProducer.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "InventoryConsumer\\InventoryConsumer.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
